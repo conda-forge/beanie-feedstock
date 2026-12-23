@@ -1,5 +1,5 @@
 {% set name = "beanie" %}
-{% set version = "2.2.0" %}
+{% set version = "2.2.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/roman-right/beanie/archive/refs/tags/{{ version }}.tar.gz
-  sha256: fe689f021551965ee43e091e078bc107c35d128dbe4443a9f721cf0e2ba5a673
+  sha256: 59822c08b64dd92fd2429905391ee826358d6bff3f4b4e938362b7e5c6f30be1
   patches:
 
 build:
